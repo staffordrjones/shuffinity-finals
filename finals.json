@@ -350,6 +350,15 @@
       ]
     },
     {
+      "id": "2027-ro-semi",
+      "name": "Selecția Națională",
+      "country": "Romania",
+      "date": "2027-02-02",
+      "stage": "Semi-final",
+      "source": "https://eurovoix.com/2026/12/21/romania-selects-for-eurovision-2027-on-march-5/",
+      "songs": []
+    },
+    {
       "id": "2027-cy-final",
       "name": "National final",
       "country": "Cyprus",
@@ -617,7 +626,56 @@
       "date": "2027-02-12",
       "stage": "Final",
       "source": "https://www.eurovision.com/calendar/",
-      "songs": []
+      "songs": [
+        {
+          "id": "2027-ua-epolets",
+          "artist": "Epolets",
+          "title": "Ідеали",
+          "source": "https://suspilne.media/culture/1460964-ogolosili-finalistiv-nacvidboru-na-evrobacenna-2027-se-odnogo-ucasnika-oberut-v-dii/"
+        },
+        {
+          "id": "2027-ua-folkulaka",
+          "artist": "FOLKULAKA",
+          "title": "Sweet summer child",
+          "source": "https://suspilne.media/culture/1460964-ogolosili-finalistiv-nacvidboru-na-evrobacenna-2027-se-odnogo-ucasnika-oberut-v-dii/"
+        },
+        {
+          "id": "2027-ua-ganna",
+          "artist": "GANNA",
+          "title": "BABA",
+          "source": "https://suspilne.media/culture/1460964-ogolosili-finalistiv-nacvidboru-na-evrobacenna-2027-se-odnogo-ucasnika-oberut-v-dii/"
+        },
+        {
+          "id": "2027-ua-kazhanna",
+          "artist": "Кажанна",
+          "title": "ON AND ON",
+          "source": "https://suspilne.media/culture/1460964-ogolosili-finalistiv-nacvidboru-na-evrobacenna-2027-se-odnogo-ucasnika-oberut-v-dii/"
+        },
+        {
+          "id": "2027-ua-melos",
+          "artist": "melos",
+          "title": "VODOYU",
+          "source": "https://eurovision.ua/vazhlyvo/8882-suspilne-oprylyudnylo-fragmenty-pisen-pretendentiv-na-mistse-vosmogo-finalista-natsvidboru-2027/"
+        },
+        {
+          "id": "2027-ua-skylerr",
+          "artist": "SKYLERR",
+          "title": "Нене",
+          "source": "https://suspilne.media/culture/1460964-ogolosili-finalistiv-nacvidboru-na-evrobacenna-2027-se-odnogo-ucasnika-oberut-v-dii/"
+        },
+        {
+          "id": "2027-ua-stasya",
+          "artist": "STASYA",
+          "title": "Колискова",
+          "source": "https://suspilne.media/culture/1460964-ogolosili-finalistiv-nacvidboru-na-evrobacenna-2027-se-odnogo-ucasnika-oberut-v-dii/"
+        },
+        {
+          "id": "2027-ua-vlad-darwin",
+          "artist": "Vlad Darwin",
+          "title": "Compass rose",
+          "source": "https://suspilne.media/culture/1460964-ogolosili-finalistiv-nacvidboru-na-evrobacenna-2027-se-odnogo-ucasnika-oberut-v-dii/"
+        }
+      ]
     },
     {
       "id": "2027-dk-final",
