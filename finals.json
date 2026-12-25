@@ -1,0 +1,1219 @@
+{
+  "version": 1,
+  "season": 2027,
+  "updated": "2026-12-25",
+  "finals": [
+    {
+      "id": "2027-mt-semi",
+      "name": "Malta Eurovision Song Contest",
+      "country": "Malta",
+      "date": "2027-01-29",
+      "stage": "Semi-final",
+      "source": "https://www.eurovision.com/stories/malta-selects-burgas-30-january-2027/",
+      "songs": []
+    },
+    {
+      "id": "2027-ee-final",
+      "name": "Eesti Laul",
+      "country": "Estonia",
+      "date": "2027-01-30",
+      "stage": "Final",
+      "source": "https://www.eurovision.com/stories/eesti-laul-2027-lineup-revealed-in-estonia/",
+      "songs": [
+        {
+          "id": "2027-ee-daniel-levi",
+          "artist": "Daniel Levi",
+          "title": "Dust",
+          "source": "https://www.eurovision.com/stories/eesti-laul-2027-lineup-revealed-in-estonia/"
+        },
+        {
+          "id": "2027-ee-jaagup-tuisk-wanda",
+          "artist": "Jaagup Tuisk & WANDA",
+          "title": "kesk öö musta merd",
+          "source": "https://www.eurovision.com/stories/eesti-laul-2027-lineup-revealed-in-estonia/"
+        },
+        {
+          "id": "2027-ee-johanna-elise",
+          "artist": "Johanna Elise",
+          "title": "Getaway Car",
+          "source": "https://www.eurovision.com/stories/eesti-laul-2027-lineup-revealed-in-estonia/"
+        },
+        {
+          "id": "2027-ee-kerli-kivilaan",
+          "artist": "Kerli Kivilaan",
+          "title": "When the World Is Over",
+          "source": "https://www.eurovision.com/stories/eesti-laul-2027-lineup-revealed-in-estonia/"
+        },
+        {
+          "id": "2027-ee-laura",
+          "artist": "Laura",
+          "title": "Metsapiiga",
+          "source": "https://www.eurovision.com/stories/eesti-laul-2027-lineup-revealed-in-estonia/"
+        },
+        {
+          "id": "2027-ee-m-els-x-j-run",
+          "artist": "m els x J-Run",
+          "title": "HUSH HUSH",
+          "source": "https://www.eurovision.com/stories/eesti-laul-2027-lineup-revealed-in-estonia/"
+        },
+        {
+          "id": "2027-ee-ollie",
+          "artist": "OLLIE",
+          "title": "Sad Every Day",
+          "source": "https://www.eurovision.com/stories/eesti-laul-2027-lineup-revealed-in-estonia/"
+        },
+        {
+          "id": "2027-ee-pale-alison-x-minimal-wind",
+          "artist": "Pale Alison x Minimal Wind",
+          "title": "Superhuman",
+          "source": "https://www.eurovision.com/stories/eesti-laul-2027-lineup-revealed-in-estonia/"
+        },
+        {
+          "id": "2027-ee-panorama-vemka-hans-markus",
+          "artist": "PANØRAMA, Vemka, Hans Markus",
+          "title": "Reflection",
+          "source": "https://www.eurovision.com/stories/eesti-laul-2027-lineup-revealed-in-estonia/"
+        },
+        {
+          "id": "2027-ee-rita-ray",
+          "artist": "Rita Ray",
+          "title": "Don’t You Agree",
+          "source": "https://www.eurovision.com/stories/eesti-laul-2027-lineup-revealed-in-estonia/"
+        },
+        {
+          "id": "2027-ee-zetod-feat-hellika",
+          "artist": "Zetod feat. hellika",
+          "title": "Kipõ-Kipõ",
+          "source": "https://www.eurovision.com/stories/eesti-laul-2027-lineup-revealed-in-estonia/"
+        },
+        {
+          "id": "2027-ee-traffic",
+          "artist": "Traffic",
+          "title": "Laava",
+          "source": "https://www.eurovision.com/stories/eesti-laul-2027-lineup-revealed-in-estonia/"
+        }
+      ]
+    },
+    {
+      "id": "2027-lu-final",
+      "name": "Luxembourg Song Contest",
+      "country": "Luxembourg",
+      "date": "2027-01-30",
+      "stage": "Final",
+      "source": "https://www.eurovision.com/stories/lineup-reveal-for-luxembourg-song-contest-2027/",
+      "songs": []
+    },
+    {
+      "id": "2027-mt-final",
+      "name": "Malta Eurovision Song Contest",
+      "country": "Malta",
+      "date": "2027-01-30",
+      "stage": "Final",
+      "source": "https://www.eurovision.com/stories/malta-selects-burgas-30-january-2027/",
+      "songs": []
+    },
+    {
+      "id": "2027-md-final",
+      "name": "Selecția Națională",
+      "country": "Moldova",
+      "date": "2027-01-30",
+      "stage": "Final",
+      "source": "https://www.eurovision.com/stories/moldovas-pre-selection-lineup-revealed/",
+      "songs": [
+        {
+          "id": "2027-md-alexia-smerea",
+          "artist": "Alexia Smerea",
+          "title": "Hai Până La Capăt!",
+          "source": "https://www.eurovision.com/stories/moldovas-pre-selection-lineup-revealed/"
+        },
+        {
+          "id": "2027-md-biana",
+          "artist": "Biana",
+          "title": "Aruncă-Mă",
+          "source": "https://www.eurovision.com/stories/moldovas-pre-selection-lineup-revealed/"
+        },
+        {
+          "id": "2027-md-cristy-rouge",
+          "artist": "Cristy Rouge",
+          "title": "Broken Wings",
+          "source": "https://www.eurovision.com/stories/moldovas-pre-selection-lineup-revealed/"
+        },
+        {
+          "id": "2027-md-cuibul-victoria-mahu",
+          "artist": "Cuibul & Victoria Mahu",
+          "title": "Madame Paris",
+          "source": "https://www.eurovision.com/stories/moldovas-pre-selection-lineup-revealed/"
+        },
+        {
+          "id": "2027-md-edward-zone-olga-verbitchi",
+          "artist": "Edward Zone & Olga Verbițchi",
+          "title": "ROCKSTAR",
+          "source": "https://www.eurovision.com/stories/moldovas-pre-selection-lineup-revealed/"
+        },
+        {
+          "id": "2027-md-ekartier",
+          "artist": "Ekartier",
+          "title": "Azi Nu Ne Pasă",
+          "source": "https://www.eurovision.com/stories/moldovas-pre-selection-lineup-revealed/"
+        },
+        {
+          "id": "2027-md-elisoa-cynthia-tadeus",
+          "artist": "Elisoa Cynthia & Tadeus",
+          "title": "I Will Rise Again",
+          "source": "https://www.eurovision.com/stories/moldovas-pre-selection-lineup-revealed/"
+        },
+        {
+          "id": "2027-md-emforia",
+          "artist": "Emforia",
+          "title": "Salut",
+          "source": "https://www.eurovision.com/stories/moldovas-pre-selection-lineup-revealed/"
+        },
+        {
+          "id": "2027-md-hans-green",
+          "artist": "Hans Green",
+          "title": "Azul",
+          "source": "https://www.eurovision.com/stories/moldovas-pre-selection-lineup-revealed/"
+        },
+        {
+          "id": "2027-md-ileana",
+          "artist": "ILEANA",
+          "title": "Sărutată de Lună",
+          "source": "https://www.eurovision.com/stories/moldovas-pre-selection-lineup-revealed/"
+        },
+        {
+          "id": "2027-md-iuliana-beregoi",
+          "artist": "Iuliana Beregoi",
+          "title": "Zaza",
+          "source": "https://www.eurovision.com/stories/moldovas-pre-selection-lineup-revealed/"
+        },
+        {
+          "id": "2027-md-lemonique",
+          "artist": "LEMONIQUE",
+          "title": "Kiss",
+          "source": "https://www.eurovision.com/stories/moldovas-pre-selection-lineup-revealed/"
+        },
+        {
+          "id": "2027-md-lorette",
+          "artist": "Lorette",
+          "title": "Sacred Powers",
+          "source": "https://www.eurovision.com/stories/moldovas-pre-selection-lineup-revealed/"
+        },
+        {
+          "id": "2027-md-maryon-king",
+          "artist": "Maryon King",
+          "title": "Lap of Luxury",
+          "source": "https://www.eurovision.com/stories/moldovas-pre-selection-lineup-revealed/"
+        },
+        {
+          "id": "2027-md-pavel-orlov",
+          "artist": "Pavel Orlov",
+          "title": "Afloat",
+          "source": "https://www.eurovision.com/stories/moldovas-pre-selection-lineup-revealed/"
+        },
+        {
+          "id": "2027-md-soledad",
+          "artist": "Soledad",
+          "title": "Undertow",
+          "source": "https://www.eurovision.com/stories/moldovas-pre-selection-lineup-revealed/"
+        },
+        {
+          "id": "2027-md-taemon",
+          "artist": "Taemon",
+          "title": "Gimme a Reason",
+          "source": "https://www.eurovision.com/stories/moldovas-pre-selection-lineup-revealed/"
+        },
+        {
+          "id": "2027-md-vera",
+          "artist": "Vera",
+          "title": "Not Afraid",
+          "source": "https://www.eurovision.com/stories/moldovas-pre-selection-lineup-revealed/"
+        },
+        {
+          "id": "2027-md-viorela-moraru",
+          "artist": "Viorela Moraru",
+          "title": "Glacier",
+          "source": "https://www.eurovision.com/stories/moldovas-pre-selection-lineup-revealed/"
+        },
+        {
+          "id": "2027-md-zelorielle",
+          "artist": "Zelorielle",
+          "title": "Artificial Dream",
+          "source": "https://www.eurovision.com/stories/moldovas-pre-selection-lineup-revealed/"
+        }
+      ]
+    },
+    {
+      "id": "2027-cy-final",
+      "name": "National final",
+      "country": "Cyprus",
+      "date": "2027-02-06",
+      "stage": "Final",
+      "source": "https://www.eurovision.com/calendar/",
+      "songs": []
+    },
+    {
+      "id": "2027-lv-final",
+      "name": "Supernova",
+      "country": "Latvia",
+      "date": "2027-02-06",
+      "stage": "Final",
+      "source": "https://www.eurovision.com/stories/supernova-2027-songs-released-in-latvia/",
+      "songs": [
+        {
+          "id": "2027-lv-agentura",
+          "artist": "Aģentūra",
+          "title": "Raudi",
+          "source": "https://www.eurovision.com/stories/supernova-2027-songs-released-in-latvia/"
+        },
+        {
+          "id": "2027-lv-blurie",
+          "artist": "Blurie",
+          "title": "Cold As Ice",
+          "source": "https://www.eurovision.com/stories/supernova-2027-songs-released-in-latvia/"
+        },
+        {
+          "id": "2027-lv-buu",
+          "artist": "Būū",
+          "title": "Wild Woman",
+          "source": "https://www.eurovision.com/stories/supernova-2027-songs-released-in-latvia/"
+        },
+        {
+          "id": "2027-lv-daba",
+          "artist": "Daba",
+          "title": "Promised Land",
+          "source": "https://www.eurovision.com/stories/supernova-2027-songs-released-in-latvia/"
+        },
+        {
+          "id": "2027-lv-elpo",
+          "artist": "Elpo",
+          "title": "Labākās Dienas",
+          "source": "https://www.eurovision.com/stories/supernova-2027-songs-released-in-latvia/"
+        },
+        {
+          "id": "2027-lv-idille",
+          "artist": "Idille",
+          "title": "About Love",
+          "source": "https://www.eurovision.com/stories/supernova-2027-songs-released-in-latvia/"
+        },
+        {
+          "id": "2027-lv-kaligo",
+          "artist": "Kaligo",
+          "title": "Raganeņa",
+          "source": "https://www.eurovision.com/stories/supernova-2027-songs-released-in-latvia/"
+        },
+        {
+          "id": "2027-lv-katrina-dimanta",
+          "artist": "Katrīna Dimanta",
+          "title": "Inner Bear",
+          "source": "https://www.eurovision.com/stories/supernova-2027-songs-released-in-latvia/"
+        },
+        {
+          "id": "2027-lv-laura-rizzotto",
+          "artist": "Laura Rizzotto",
+          "title": "Suar (VII)",
+          "source": "https://www.eurovision.com/stories/supernova-2027-songs-released-in-latvia/"
+        },
+        {
+          "id": "2027-lv-legzdina",
+          "artist": "Legzdina",
+          "title": "Lelle",
+          "source": "https://www.eurovision.com/stories/supernova-2027-songs-released-in-latvia/"
+        },
+        {
+          "id": "2027-lv-maarmaar",
+          "artist": "Maarmaar",
+          "title": "Stāt",
+          "source": "https://www.eurovision.com/stories/supernova-2027-songs-released-in-latvia/"
+        },
+        {
+          "id": "2027-lv-markus-riva",
+          "artist": "Markus Riva",
+          "title": "Rēgs",
+          "source": "https://www.eurovision.com/stories/supernova-2027-songs-released-in-latvia/"
+        },
+        {
+          "id": "2027-lv-markuss",
+          "artist": "Markuss",
+          "title": "Closer to the Cut",
+          "source": "https://www.eurovision.com/stories/supernova-2027-songs-released-in-latvia/"
+        },
+        {
+          "id": "2027-lv-marta",
+          "artist": "Marta",
+          "title": "Make It a Vibe",
+          "source": "https://www.eurovision.com/stories/supernova-2027-songs-released-in-latvia/"
+        },
+        {
+          "id": "2027-lv-tikasha-sakama",
+          "artist": "Tikasha Sakama",
+          "title": "Sexyish",
+          "source": "https://www.eurovision.com/stories/supernova-2027-songs-released-in-latvia/"
+        },
+        {
+          "id": "2027-lv-yut",
+          "artist": "Yūt",
+          "title": "Somebody",
+          "source": "https://www.eurovision.com/stories/supernova-2027-songs-released-in-latvia/"
+        }
+      ]
+    },
+    {
+      "id": "2027-se-heat-1",
+      "name": "Melodifestivalen",
+      "country": "Sweden",
+      "date": "2027-02-06",
+      "stage": "Heat 1",
+      "source": "https://www.svt.se/kultur/melodifestivalen-2027-artister-datum-och-final",
+      "songs": [
+        {
+          "id": "2027-se-watchme",
+          "artist": "WATCHME",
+          "title": "7 Nights",
+          "source": "https://www.eurovision.com/stories/sweden-melodifestivalen-2027-lineup-is-out/"
+        },
+        {
+          "id": "2027-se-nanne-gronvall",
+          "artist": "Nanne Grönvall",
+          "title": "Babylon",
+          "source": "https://www.eurovision.com/stories/sweden-melodifestivalen-2027-lineup-is-out/"
+        },
+        {
+          "id": "2027-se-joanne-nugas",
+          "artist": "Joanné Nugas",
+          "title": "Maybe I’ll Heal",
+          "source": "https://www.eurovision.com/stories/sweden-melodifestivalen-2027-lineup-is-out/"
+        },
+        {
+          "id": "2027-se-love-stenmarck",
+          "artist": "Love Stenmarck",
+          "title": "Pour",
+          "source": "https://www.eurovision.com/stories/sweden-melodifestivalen-2027-lineup-is-out/"
+        },
+        {
+          "id": "2027-se-dotter",
+          "artist": "Dotter",
+          "title": "So Who Am I",
+          "source": "https://www.eurovision.com/stories/sweden-melodifestivalen-2027-lineup-is-out/"
+        },
+        {
+          "id": "2027-se-kevin-walker",
+          "artist": "Kevin Walker",
+          "title": "Try",
+          "source": "https://www.eurovision.com/stories/sweden-melodifestivalen-2027-lineup-is-out/"
+        }
+      ]
+    },
+    {
+      "id": "2027-gr-semi-1",
+      "name": "Sing for Greece",
+      "country": "Greece",
+      "date": "2027-02-09",
+      "stage": "Semi-final 1",
+      "source": "https://www.eurovision.com/calendar/",
+      "songs": []
+    },
+    {
+      "id": "2027-gr-semi-2",
+      "name": "Sing for Greece",
+      "country": "Greece",
+      "date": "2027-02-11",
+      "stage": "Semi-final 2",
+      "source": "https://www.eurovision.com/calendar/",
+      "songs": []
+    },
+    {
+      "id": "2027-pl-final",
+      "name": "Krajowe Preselekcje",
+      "country": "Poland",
+      "date": "2027-02-12",
+      "stage": "Final",
+      "source": "https://www.eurovision.com/stories/10-acts-compete-to-represent-poland-2027/",
+      "songs": [
+        {
+          "id": "2027-pl-bela",
+          "artist": "Bela",
+          "title": "Lost in Blue",
+          "source": "https://www.eurovision.com/stories/10-acts-compete-to-represent-poland-2027/"
+        },
+        {
+          "id": "2027-pl-clodie",
+          "artist": "Clödie",
+          "title": "Pretty Breakdown",
+          "source": "https://www.eurovision.com/stories/10-acts-compete-to-represent-poland-2027/"
+        },
+        {
+          "id": "2027-pl-emmeth-olica",
+          "artist": "Emmeth & Olica",
+          "title": "Crawling Out",
+          "source": "https://www.eurovision.com/stories/10-acts-compete-to-represent-poland-2027/"
+        },
+        {
+          "id": "2027-pl-fabijanski-x-darya",
+          "artist": "Fabijański x Darya",
+          "title": "Perfume",
+          "source": "https://www.eurovision.com/stories/10-acts-compete-to-represent-poland-2027/"
+        },
+        {
+          "id": "2027-pl-halina-mlynkova-slask",
+          "artist": "Halina Mlynkova & Śląsk",
+          "title": "Pójdę i Tak",
+          "source": "https://www.eurovision.com/stories/10-acts-compete-to-represent-poland-2027/"
+        },
+        {
+          "id": "2027-pl-iza-plociennik",
+          "artist": "Iza Płóciennik",
+          "title": "Blame It on Me",
+          "source": "https://www.eurovision.com/stories/10-acts-compete-to-represent-poland-2027/"
+        },
+        {
+          "id": "2027-pl-kuba-szmajkowsky",
+          "artist": "Kuba Szmajkowsky",
+          "title": "Party Is Over",
+          "source": "https://www.eurovision.com/stories/10-acts-compete-to-represent-poland-2027/"
+        },
+        {
+          "id": "2027-pl-maks-lapinski",
+          "artist": "Maks Łapiński",
+          "title": "Go Back to You",
+          "source": "https://www.eurovision.com/stories/10-acts-compete-to-represent-poland-2027/"
+        },
+        {
+          "id": "2027-pl-patryk-skoczynski",
+          "artist": "Patryk Skoczyński",
+          "title": "On the Other Side",
+          "source": "https://www.eurovision.com/stories/10-acts-compete-to-represent-poland-2027/"
+        },
+        {
+          "id": "2027-pl-rav-kozik",
+          "artist": "Rav Kozik",
+          "title": "Maniac",
+          "source": "https://www.eurovision.com/stories/10-acts-compete-to-represent-poland-2027/"
+        },
+        {
+          "id": "2027-pl-saszan",
+          "artist": "Saszan",
+          "title": "Crazy",
+          "source": "https://www.eurovision.com/stories/10-acts-compete-to-represent-poland-2027/"
+        },
+        {
+          "id": "2027-pl-staszek-z-gor-sound-n-grace",
+          "artist": "Staszek z Gór & Sound'n'Grace",
+          "title": "Tu Mój Dom",
+          "source": "https://www.eurovision.com/stories/10-acts-compete-to-represent-poland-2027/"
+        }
+      ]
+    },
+    {
+      "id": "2027-ua-final",
+      "name": "Vidbir",
+      "country": "Ukraine",
+      "date": "2027-02-12",
+      "stage": "Final",
+      "source": "https://www.eurovision.com/calendar/",
+      "songs": []
+    },
+    {
+      "id": "2027-dk-final",
+      "name": "Dansk Melodi Grand Prix",
+      "country": "Denmark",
+      "date": "2027-02-13",
+      "stage": "Final",
+      "source": "https://www.eurovision.com/calendar/",
+      "songs": []
+    },
+    {
+      "id": "2027-gr-final",
+      "name": "Sing for Greece",
+      "country": "Greece",
+      "date": "2027-02-13",
+      "stage": "Final",
+      "source": "https://www.eurovision.com/calendar/",
+      "songs": []
+    },
+    {
+      "id": "2027-no-final",
+      "name": "Melodi Grand Prix",
+      "country": "Norway",
+      "date": "2027-02-13",
+      "stage": "Final",
+      "source": "https://www.eurovision.com/calendar/",
+      "songs": []
+    },
+    {
+      "id": "2027-se-heat-2",
+      "name": "Melodifestivalen",
+      "country": "Sweden",
+      "date": "2027-02-13",
+      "stage": "Heat 2",
+      "source": "https://www.svt.se/kultur/melodifestivalen-2027-artister-datum-och-final",
+      "songs": [
+        {
+          "id": "2027-se-little-sis-nora",
+          "artist": "Little Sis Nora",
+          "title": "BIBIMBAP",
+          "source": "https://www.eurovision.com/stories/sweden-melodifestivalen-2027-lineup-is-out/"
+        },
+        {
+          "id": "2027-se-linda-pritchard",
+          "artist": "Linda Pritchard",
+          "title": "Levitate",
+          "source": "https://www.eurovision.com/stories/sweden-melodifestivalen-2027-lineup-is-out/"
+        },
+        {
+          "id": "2027-se-theo",
+          "artist": "Theo",
+          "title": "Look At Me",
+          "source": "https://www.eurovision.com/stories/sweden-melodifestivalen-2027-lineup-is-out/"
+        },
+        {
+          "id": "2027-se-eva-jumatate",
+          "artist": "Eva Jumatate",
+          "title": "Perfect",
+          "source": "https://www.eurovision.com/stories/sweden-melodifestivalen-2027-lineup-is-out/"
+        },
+        {
+          "id": "2027-se-caspar-camitz",
+          "artist": "Caspar Camitz",
+          "title": "Say It In A Song",
+          "source": "https://www.eurovision.com/stories/sweden-melodifestivalen-2027-lineup-is-out/"
+        },
+        {
+          "id": "2027-se-dom-forsta",
+          "artist": "Dom Första",
+          "title": "Änglarna",
+          "source": "https://www.eurovision.com/stories/sweden-melodifestivalen-2027-lineup-is-out/"
+        }
+      ]
+    },
+    {
+      "id": "2027-ua-results",
+      "name": "Vidbir",
+      "country": "Ukraine",
+      "date": "2027-02-14",
+      "stage": "Results show",
+      "source": "https://www.eurovision.com/calendar/",
+      "songs": []
+    },
+    {
+      "id": "2027-it-eurovision-night",
+      "name": "Sanremo",
+      "country": "Italy",
+      "date": "2027-02-19",
+      "stage": "Eurovision night",
+      "source": "https://www.eurovision.com/calendar/",
+      "songs": [
+        {
+          "id": "2027-it-salmo",
+          "artist": "Salmo",
+          "title": "Non Volevo",
+          "source": "https://www.eurovision.com/stories/italys-festival-di-sanremo-lineup-announced-2027/"
+        },
+        {
+          "id": "2027-it-emma",
+          "artist": "Emma",
+          "title": "Sempre Sempre",
+          "source": "https://www.eurovision.com/stories/italys-festival-di-sanremo-lineup-announced-2027/"
+        },
+        {
+          "id": "2027-it-loredana-berte",
+          "artist": "Loredana Berté",
+          "title": "Primafila",
+          "source": "https://www.eurovision.com/stories/italys-festival-di-sanremo-lineup-announced-2027/"
+        },
+        {
+          "id": "2027-it-centomilacarie",
+          "artist": "Centomilacarie",
+          "title": "Felici Con Poco",
+          "source": "https://www.eurovision.com/stories/italys-festival-di-sanremo-lineup-announced-2027/"
+        },
+        {
+          "id": "2027-it-gaia",
+          "artist": "Gaia",
+          "title": "Bonita",
+          "source": "https://www.eurovision.com/stories/italys-festival-di-sanremo-lineup-announced-2027/"
+        },
+        {
+          "id": "2027-it-tamango",
+          "artist": "Tamango",
+          "title": "Canzone Per il Festival Della Canzone",
+          "source": "https://www.eurovision.com/stories/italys-festival-di-sanremo-lineup-announced-2027/"
+        },
+        {
+          "id": "2027-it-annalisa",
+          "artist": "Annalisa",
+          "title": "Anna Ti Sei Fatta Male",
+          "source": "https://www.eurovision.com/stories/italys-festival-di-sanremo-lineup-announced-2027/"
+        },
+        {
+          "id": "2027-it-fresh-mula",
+          "artist": "Fresh Mula",
+          "title": "Grazie al Cielo",
+          "source": "https://www.eurovision.com/stories/italys-festival-di-sanremo-lineup-announced-2027/"
+        },
+        {
+          "id": "2027-it-paola-chiara",
+          "artist": "Paola & Chiara",
+          "title": "Dov’è l’Amore?",
+          "source": "https://www.eurovision.com/stories/italys-festival-di-sanremo-lineup-announced-2027/"
+        },
+        {
+          "id": "2027-it-alfa",
+          "artist": "Alfa",
+          "title": "Milleuno",
+          "source": "https://www.eurovision.com/stories/italys-festival-di-sanremo-lineup-announced-2027/"
+        },
+        {
+          "id": "2027-it-sarah-toscano",
+          "artist": "Sarah Toscano",
+          "title": "Si Vive Di Notte",
+          "source": "https://www.eurovision.com/stories/italys-festival-di-sanremo-lineup-announced-2027/"
+        },
+        {
+          "id": "2027-it-ghali",
+          "artist": "Ghali",
+          "title": "Utopia",
+          "source": "https://www.eurovision.com/stories/italys-festival-di-sanremo-lineup-announced-2027/"
+        },
+        {
+          "id": "2027-it-california",
+          "artist": "California",
+          "title": "Disinamorarsi",
+          "source": "https://www.eurovision.com/stories/italys-festival-di-sanremo-lineup-announced-2027/"
+        },
+        {
+          "id": "2027-it-tananai",
+          "artist": "Tananai",
+          "title": "Cara Killer",
+          "source": "https://www.eurovision.com/stories/italys-festival-di-sanremo-lineup-announced-2027/"
+        },
+        {
+          "id": "2027-it-emma-nolde",
+          "artist": "Emma Nolde",
+          "title": "Faremmo Più Paura di Loro",
+          "source": "https://www.eurovision.com/stories/italys-festival-di-sanremo-lineup-announced-2027/"
+        },
+        {
+          "id": "2027-it-settembre",
+          "artist": "Settembre",
+          "title": "Forse, Mai Respiro",
+          "source": "https://www.eurovision.com/stories/italys-festival-di-sanremo-lineup-announced-2027/"
+        },
+        {
+          "id": "2027-it-jalisse",
+          "artist": "Jalisse",
+          "title": "Dai e Dai",
+          "source": "https://www.eurovision.com/stories/italys-festival-di-sanremo-lineup-announced-2027/"
+        },
+        {
+          "id": "2027-it-rose-villain",
+          "artist": "Rose Villain",
+          "title": "Il Meteo Dà Sole Ma Io Vedo Solo Precipitazioni All’orizzonte",
+          "source": "https://www.eurovision.com/stories/italys-festival-di-sanremo-lineup-announced-2027/"
+        },
+        {
+          "id": "2027-it-22simba",
+          "artist": "22simba",
+          "title": "Il Vento",
+          "source": "https://www.eurovision.com/stories/italys-festival-di-sanremo-lineup-announced-2027/"
+        },
+        {
+          "id": "2027-it-the-kolors",
+          "artist": "The Kolors",
+          "title": "Tra di Noi",
+          "source": "https://www.eurovision.com/stories/italys-festival-di-sanremo-lineup-announced-2027/"
+        },
+        {
+          "id": "2027-it-diodato",
+          "artist": "Diodato",
+          "title": "È Stato Bellissimo",
+          "source": "https://www.eurovision.com/stories/italys-festival-di-sanremo-lineup-announced-2027/"
+        },
+        {
+          "id": "2027-it-lumiero",
+          "artist": "Lumiero",
+          "title": "Ridere",
+          "source": "https://www.eurovision.com/stories/italys-festival-di-sanremo-lineup-announced-2027/"
+        },
+        {
+          "id": "2027-it-achille-lauro",
+          "artist": "Achille Lauro",
+          "title": "Finchè Esistono le Stelle",
+          "source": "https://www.eurovision.com/stories/italys-festival-di-sanremo-lineup-announced-2027/"
+        },
+        {
+          "id": "2027-it-santamarea",
+          "artist": "Santamarea",
+          "title": "Chiamami Temporale",
+          "source": "https://www.eurovision.com/stories/italys-festival-di-sanremo-lineup-announced-2027/"
+        },
+        {
+          "id": "2027-it-primogenito",
+          "artist": "Primogenito",
+          "title": "Una Carezza a Mano Chiusa",
+          "source": "https://www.eurovision.com/stories/italys-festival-di-sanremo-lineup-announced-2027/"
+        }
+      ]
+    },
+    {
+      "id": "2027-fi-final",
+      "name": "UMK",
+      "country": "Finland",
+      "date": "2027-02-20",
+      "stage": "Final",
+      "source": "https://yle.fi/a/74-20262527",
+      "songs": []
+    },
+    {
+      "id": "2027-lt-final",
+      "name": "Eurovizija.LT",
+      "country": "Lithuania",
+      "date": "2027-02-20",
+      "stage": "Final",
+      "source": "https://www.lrt.lt/naujienos/muzika/680/3153129/pokyciai-eurovizija-lt-dalyviu-sarase-prie-atrankos-jungiasi-du-nauji-vardai",
+      "songs": [
+        {
+          "id": "2027-lt-adelija",
+          "artist": "Adelija",
+          "title": "The light",
+          "source": "https://www.lrt.lt/naujienos/muzika/680/3153129/pokyciai-eurovizija-lt-dalyviu-sarase-prie-atrankos-jungiasi-du-nauji-vardai"
+        },
+        {
+          "id": "2027-lt-aiste-lukk",
+          "artist": "Aiste Lukk",
+          "title": "Nepabėgsi",
+          "source": "https://www.lrt.lt/naujienos/muzika/680/3153129/pokyciai-eurovizija-lt-dalyviu-sarase-prie-atrankos-jungiasi-du-nauji-vardai"
+        },
+        {
+          "id": "2027-lt-greta-svedkauske",
+          "artist": "Greta Švedkauskė",
+          "title": "Let me rise",
+          "source": "https://www.lrt.lt/naujienos/muzika/680/3153129/pokyciai-eurovizija-lt-dalyviu-sarase-prie-atrankos-jungiasi-du-nauji-vardai"
+        },
+        {
+          "id": "2027-lt-gruodis",
+          "artist": "Gruodis",
+          "title": "Kaip bus, taip bus",
+          "source": "https://www.lrt.lt/naujienos/muzika/680/3153129/pokyciai-eurovizija-lt-dalyviu-sarase-prie-atrankos-jungiasi-du-nauji-vardai"
+        },
+        {
+          "id": "2027-lt-ingaja",
+          "artist": "Ingaja",
+          "title": "Worried Heart",
+          "source": "https://www.lrt.lt/naujienos/muzika/680/3153129/pokyciai-eurovizija-lt-dalyviu-sarase-prie-atrankos-jungiasi-du-nauji-vardai"
+        },
+        {
+          "id": "2027-lt-yokauyu",
+          "artist": "yokauyu",
+          "title": "Marija",
+          "source": "https://www.lrt.lt/naujienos/muzika/680/3153129/pokyciai-eurovizija-lt-dalyviu-sarase-prie-atrankos-jungiasi-du-nauji-vardai"
+        },
+        {
+          "id": "2027-lt-juda",
+          "artist": "Juda",
+          "title": "Įstrigau",
+          "source": "https://www.lrt.lt/naujienos/muzika/680/3153129/pokyciai-eurovizija-lt-dalyviu-sarase-prie-atrankos-jungiasi-du-nauji-vardai"
+        },
+        {
+          "id": "2027-lt-juste-osh",
+          "artist": "Justė Osh",
+          "title": "Rytas",
+          "source": "https://www.lrt.lt/naujienos/muzika/680/3153129/pokyciai-eurovizija-lt-dalyviu-sarase-prie-atrankos-jungiasi-du-nauji-vardai"
+        },
+        {
+          "id": "2027-lt-katazina-ir-viktorija-arlauskiene",
+          "artist": "Katažina ir Viktorija Arlauskienė",
+          "title": "Meilė – mano kelias",
+          "source": "https://www.lrt.lt/naujienos/muzika/680/3153129/pokyciai-eurovizija-lt-dalyviu-sarase-prie-atrankos-jungiasi-du-nauji-vardai"
+        },
+        {
+          "id": "2027-lt-klodele",
+          "artist": "Klodelė",
+          "title": "Varinė širdis",
+          "source": "https://www.lrt.lt/naujienos/muzika/680/3153129/pokyciai-eurovizija-lt-dalyviu-sarase-prie-atrankos-jungiasi-du-nauji-vardai"
+        },
+        {
+          "id": "2027-lt-laimingu-buti-lengva",
+          "artist": "Laimingu būti lengva",
+          "title": "Meilės tauta",
+          "source": "https://www.lrt.lt/naujienos/muzika/680/3153129/pokyciai-eurovizija-lt-dalyviu-sarase-prie-atrankos-jungiasi-du-nauji-vardai"
+        },
+        {
+          "id": "2027-lt-laimonas-bendaravicius",
+          "artist": "Laimonas Bendaravičius",
+          "title": "Mess Like Me",
+          "source": "https://www.lrt.lt/naujienos/muzika/680/3153129/pokyciai-eurovizija-lt-dalyviu-sarase-prie-atrankos-jungiasi-du-nauji-vardai"
+        },
+        {
+          "id": "2027-lt-li-choir",
+          "artist": "LI Choir",
+          "title": "Lonely",
+          "source": "https://www.lrt.lt/naujienos/muzika/680/3153129/pokyciai-eurovizija-lt-dalyviu-sarase-prie-atrankos-jungiasi-du-nauji-vardai"
+        },
+        {
+          "id": "2027-lt-liepa",
+          "artist": "Liepa",
+          "title": "Alibi",
+          "source": "https://www.lrt.lt/naujienos/muzika/680/3153129/pokyciai-eurovizija-lt-dalyviu-sarase-prie-atrankos-jungiasi-du-nauji-vardai"
+        },
+        {
+          "id": "2027-lt-lina-stalyte",
+          "artist": "Lina Štalytė",
+          "title": "Move",
+          "source": "https://www.lrt.lt/naujienos/muzika/680/3153129/pokyciai-eurovizija-lt-dalyviu-sarase-prie-atrankos-jungiasi-du-nauji-vardai"
+        },
+        {
+          "id": "2027-lt-lizrdess",
+          "artist": "lizRdess",
+          "title": "Lizard Queen",
+          "source": "https://www.lrt.lt/naujienos/muzika/680/3153129/pokyciai-eurovizija-lt-dalyviu-sarase-prie-atrankos-jungiasi-du-nauji-vardai"
+        },
+        {
+          "id": "2027-lt-marijanas",
+          "artist": "Marijanas",
+          "title": "Be mine",
+          "source": "https://www.lrt.lt/naujienos/muzika/680/3153129/pokyciai-eurovizija-lt-dalyviu-sarase-prie-atrankos-jungiasi-du-nauji-vardai"
+        },
+        {
+          "id": "2027-lt-martia",
+          "artist": "MARTÌA",
+          "title": "Melodija",
+          "source": "https://www.lrt.lt/naujienos/muzika/680/3153129/pokyciai-eurovizija-lt-dalyviu-sarase-prie-atrankos-jungiasi-du-nauji-vardai"
+        },
+        {
+          "id": "2027-lt-metafora",
+          "artist": "Metafora",
+          "title": "Atsiprašau",
+          "source": "https://www.lrt.lt/naujienos/muzika/680/3153129/pokyciai-eurovizija-lt-dalyviu-sarase-prie-atrankos-jungiasi-du-nauji-vardai"
+        },
+        {
+          "id": "2027-lt-monce",
+          "artist": "MONCÈ",
+          "title": "A Song I Used To Know",
+          "source": "https://www.lrt.lt/naujienos/muzika/680/3153129/pokyciai-eurovizija-lt-dalyviu-sarase-prie-atrankos-jungiasi-du-nauji-vardai"
+        },
+        {
+          "id": "2027-lt-nika",
+          "artist": "Nika",
+          "title": "Shoes",
+          "source": "https://www.lrt.lt/naujienos/muzika/680/3153129/pokyciai-eurovizija-lt-dalyviu-sarase-prie-atrankos-jungiasi-du-nauji-vardai"
+        },
+        {
+          "id": "2027-lt-raimonda-masiulyte",
+          "artist": "Raimonda Masiulytė",
+          "title": "Last Train",
+          "source": "https://www.lrt.lt/naujienos/muzika/680/3153129/pokyciai-eurovizija-lt-dalyviu-sarase-prie-atrankos-jungiasi-du-nauji-vardai"
+        },
+        {
+          "id": "2027-lt-saules-dievas",
+          "artist": "Saulės Dievas",
+          "title": "Be pabaigos",
+          "source": "https://www.lrt.lt/naujienos/muzika/680/3153129/pokyciai-eurovizija-lt-dalyviu-sarase-prie-atrankos-jungiasi-du-nauji-vardai"
+        },
+        {
+          "id": "2027-lt-silvija-lubyte",
+          "artist": "Silvija Lubytė",
+          "title": "Final Cut",
+          "source": "https://www.lrt.lt/naujienos/muzika/680/3153129/pokyciai-eurovizija-lt-dalyviu-sarase-prie-atrankos-jungiasi-du-nauji-vardai"
+        }
+      ]
+    },
+    {
+      "id": "2027-se-heat-3",
+      "name": "Melodifestivalen",
+      "country": "Sweden",
+      "date": "2027-02-20",
+      "stage": "Heat 3",
+      "source": "https://www.svt.se/kultur/melodifestivalen-2027-artister-datum-och-final",
+      "songs": [
+        {
+          "id": "2027-se-e-type",
+          "artist": "E-Type",
+          "title": "I Leave Tonight",
+          "source": "https://www.eurovision.com/stories/sweden-melodifestivalen-2027-lineup-is-out/"
+        },
+        {
+          "id": "2027-se-imenella",
+          "artist": "IMENELLA",
+          "title": "Krokodiltårar",
+          "source": "https://www.eurovision.com/stories/sweden-melodifestivalen-2027-lineup-is-out/"
+        },
+        {
+          "id": "2027-se-cazzi-opeia",
+          "artist": "Cazzi Opeia",
+          "title": "Memories Of You",
+          "source": "https://www.eurovision.com/stories/sweden-melodifestivalen-2027-lineup-is-out/"
+        },
+        {
+          "id": "2027-se-melwin-wid",
+          "artist": "Melwin Wid",
+          "title": "Min saga",
+          "source": "https://www.eurovision.com/stories/sweden-melodifestivalen-2027-lineup-is-out/"
+        },
+        {
+          "id": "2027-se-nicke-borg",
+          "artist": "Nicke Borg",
+          "title": "Promised Land",
+          "source": "https://www.eurovision.com/stories/sweden-melodifestivalen-2027-lineup-is-out/"
+        },
+        {
+          "id": "2027-se-jackie-mere",
+          "artist": "Jackie Mere",
+          "title": "Silent Night",
+          "source": "https://www.eurovision.com/stories/sweden-melodifestivalen-2027-lineup-is-out/"
+        }
+      ]
+    },
+    {
+      "id": "2027-de-final",
+      "name": "Das Deutsche Finale",
+      "country": "Germany",
+      "date": "2027-02-27",
+      "stage": "Final",
+      "source": "https://www.eurovision.com/calendar/",
+      "songs": []
+    },
+    {
+      "id": "2027-se-heat-4",
+      "name": "Melodifestivalen",
+      "country": "Sweden",
+      "date": "2027-02-27",
+      "stage": "Heat 4",
+      "source": "https://www.svt.se/kultur/melodifestivalen-2027-artister-datum-och-final",
+      "songs": [
+        {
+          "id": "2027-se-ulrik-munther",
+          "artist": "Ulrik Munther",
+          "title": "Allt du har",
+          "source": "https://www.eurovision.com/stories/sweden-melodifestivalen-2027-lineup-is-out/"
+        },
+        {
+          "id": "2027-se-envyyou",
+          "artist": "ENVYYOU",
+          "title": "Antidote",
+          "source": "https://www.eurovision.com/stories/sweden-melodifestivalen-2027-lineup-is-out/"
+        },
+        {
+          "id": "2027-se-mathilda-bohman",
+          "artist": "Mathilda Bohman",
+          "title": "Don't You Worry",
+          "source": "https://www.eurovision.com/stories/sweden-melodifestivalen-2027-lineup-is-out/"
+        },
+        {
+          "id": "2027-se-maria-sur",
+          "artist": "Maria Sur",
+          "title": "Dusha Moya",
+          "source": "https://www.eurovision.com/stories/sweden-melodifestivalen-2027-lineup-is-out/"
+        },
+        {
+          "id": "2027-se-arja-saijonmaa",
+          "artist": "Arja Saijonmaa",
+          "title": "La Vie En Tango",
+          "source": "https://www.eurovision.com/stories/sweden-melodifestivalen-2027-lineup-is-out/"
+        },
+        {
+          "id": "2027-se-royz-rollerz",
+          "artist": "Royz Rollerz",
+          "title": "Partaj",
+          "source": "https://www.eurovision.com/stories/sweden-melodifestivalen-2027-lineup-is-out/"
+        }
+      ]
+    },
+    {
+      "id": "2027-sm-semi-1",
+      "name": "San Marino Song Contest",
+      "country": "San Marino",
+      "date": "2027-03-03",
+      "stage": "Semi-final 1",
+      "source": "https://www.eurovision.com/calendar/",
+      "songs": []
+    },
+    {
+      "id": "2027-sm-semi-2",
+      "name": "San Marino Song Contest",
+      "country": "San Marino",
+      "date": "2027-03-04",
+      "stage": "Semi-final 2",
+      "source": "https://www.eurovision.com/calendar/",
+      "songs": []
+    },
+    {
+      "id": "2027-ro-final",
+      "name": "Selecția Națională",
+      "country": "Romania",
+      "date": "2027-03-05",
+      "stage": "Final",
+      "source": "https://www.eurovision.com/calendar/",
+      "songs": []
+    },
+    {
+      "id": "2027-pt-final",
+      "name": "Festival da Canção",
+      "country": "Portugal",
+      "date": "2027-03-06",
+      "stage": "Final",
+      "source": "https://www.eurovision.com/stories/16-acts-confirmed-for-portuguese-pre-selection/",
+      "songs": [
+        {
+          "id": "2027-pt-aris",
+          "artist": "Aris",
+          "title": "Não Chega",
+          "source": "https://www.eurovision.com/stories/16-acts-confirmed-for-portuguese-pre-selection/"
+        },
+        {
+          "id": "2027-pt-basalto",
+          "artist": "Basalto",
+          "title": "Golpe Só",
+          "source": "https://www.eurovision.com/stories/16-acts-confirmed-for-portuguese-pre-selection/"
+        },
+        {
+          "id": "2027-pt-carluz-belo",
+          "artist": "Carluz Belo",
+          "title": "Sem Retorno",
+          "source": "https://www.eurovision.com/stories/16-acts-confirmed-for-portuguese-pre-selection/"
+        },
+        {
+          "id": "2027-pt-daniela-soares",
+          "artist": "Daniela Soares",
+          "title": "Eunice",
+          "source": "https://www.eurovision.com/stories/16-acts-confirmed-for-portuguese-pre-selection/"
+        },
+        {
+          "id": "2027-pt-gui-aly",
+          "artist": "Gui Aly",
+          "title": "Leaving You",
+          "source": "https://www.eurovision.com/stories/16-acts-confirmed-for-portuguese-pre-selection/"
+        },
+        {
+          "id": "2027-pt-ines-monstro",
+          "artist": "Inês Monstro",
+          "title": "Rouca",
+          "source": "https://www.eurovision.com/stories/16-acts-confirmed-for-portuguese-pre-selection/"
+        },
+        {
+          "id": "2027-pt-joao-mesquita",
+          "artist": "João Mesquita",
+          "title": "Tou Tão Em Baixo",
+          "source": "https://www.eurovision.com/stories/16-acts-confirmed-for-portuguese-pre-selection/"
+        },
+        {
+          "id": "2027-pt-josh",
+          "artist": "JOSH",
+          "title": "Memória",
+          "source": "https://www.eurovision.com/stories/16-acts-confirmed-for-portuguese-pre-selection/"
+        },
+        {
+          "id": "2027-pt-karetus-sebastiao-antunes",
+          "artist": "Karetus, Sebastião Antunes",
+          "title": "Lhoba",
+          "source": "https://www.eurovision.com/stories/16-acts-confirmed-for-portuguese-pre-selection/"
+        },
+        {
+          "id": "2027-pt-luiana-abrantes",
+          "artist": "Luiana Abrantes",
+          "title": "Pássaro",
+          "source": "https://www.eurovision.com/stories/16-acts-confirmed-for-portuguese-pre-selection/"
+        },
+        {
+          "id": "2027-pt-makaio",
+          "artist": "Makaio",
+          "title": "Aliens This World Forgot",
+          "source": "https://www.eurovision.com/stories/16-acts-confirmed-for-portuguese-pre-selection/"
+        },
+        {
+          "id": "2027-pt-marta-bettencourt",
+          "artist": "Marta Bettencourt",
+          "title": "Chama-lhe Pelo Nome",
+          "source": "https://www.eurovision.com/stories/16-acts-confirmed-for-portuguese-pre-selection/"
+        },
+        {
+          "id": "2027-pt-mei-rose",
+          "artist": "MEI ROSE",
+          "title": "Voa, Andorinha!",
+          "source": "https://www.eurovision.com/stories/16-acts-confirmed-for-portuguese-pre-selection/"
+        },
+        {
+          "id": "2027-pt-sara-megre",
+          "artist": "Sara Megre",
+          "title": "Performativa",
+          "source": "https://www.eurovision.com/stories/16-acts-confirmed-for-portuguese-pre-selection/"
+        },
+        {
+          "id": "2027-pt-valter-mira",
+          "artist": "Valter Mira",
+          "title": "Lua Verde",
+          "source": "https://www.eurovision.com/stories/16-acts-confirmed-for-portuguese-pre-selection/"
+        },
+        {
+          "id": "2027-pt-voodoo-marmalade",
+          "artist": "Voodoo Marmalade",
+          "title": "Veneno Dado",
+          "source": "https://www.eurovision.com/stories/16-acts-confirmed-for-portuguese-pre-selection/"
+        }
+      ]
+    },
+    {
+      "id": "2027-sm-final",
+      "name": "San Marino Song Contest",
+      "country": "San Marino",
+      "date": "2027-03-06",
+      "stage": "Final",
+      "source": "https://www.eurovision.com/calendar/",
+      "songs": []
+    },
+    {
+      "id": "2027-se-heat-5",
+      "name": "Melodifestivalen",
+      "country": "Sweden",
+      "date": "2027-03-06",
+      "stage": "Heat 5",
+      "source": "https://www.svt.se/kultur/melodifestivalen-2027-artister-datum-och-final",
+      "songs": [
+        {
+          "id": "2027-se-ingrid",
+          "artist": "Ingrid",
+          "title": "Bad News",
+          "source": "https://www.eurovision.com/stories/sweden-melodifestivalen-2027-lineup-is-out/"
+        },
+        {
+          "id": "2027-se-per-andersson",
+          "artist": "Per Andersson",
+          "title": "Glitterman",
+          "source": "https://www.eurovision.com/stories/sweden-melodifestivalen-2027-lineup-is-out/"
+        },
+        {
+          "id": "2027-se-e-m-d",
+          "artist": "E.M.D.",
+          "title": "Jennie, Jennie, Jennie",
+          "source": "https://www.eurovision.com/stories/sweden-melodifestivalen-2027-lineup-is-out/"
+        },
+        {
+          "id": "2027-se-nomi",
+          "artist": "Nomi",
+          "title": "Rise",
+          "source": "https://www.eurovision.com/stories/sweden-melodifestivalen-2027-lineup-is-out/"
+        },
+        {
+          "id": "2027-se-ella-rammelt",
+          "artist": "Ella Rammelt",
+          "title": "Tänker på mig själv",
+          "source": "https://www.eurovision.com/stories/sweden-melodifestivalen-2027-lineup-is-out/"
+        },
+        {
+          "id": "2027-se-bishara",
+          "artist": "Bishara",
+          "title": "Wave by Wave",
+          "source": "https://www.eurovision.com/stories/sweden-melodifestivalen-2027-lineup-is-out/"
+        }
+      ]
+    },
+    {
+      "id": "2027-se-final",
+      "name": "Melodifestivalen",
+      "country": "Sweden",
+      "date": "2027-03-13",
+      "stage": "Final",
+      "source": "https://www.svt.se/kultur/melodifestivalen-2027-artister-datum-och-final",
+      "songs": []
+    }
+  ]
+}
