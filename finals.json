@@ -4,6 +4,113 @@
   "updated": "2026-12-25",
   "finals": [
     {
+      "id": "2027-al-final",
+      "name": "Festivali i Këngës",
+      "country": "Albania",
+      "date": "2026-12-20",
+      "stage": "Final",
+      "source": "https://eurovoix.com/2026/12/19/festivali-i-kenges-65-final-running-order-nostalgia-night-guests-announced/",
+      "songs": [
+        {
+          "id": "2027-al-djemte-e-detit",
+          "artist": "Djemtë e Detit",
+          "title": "Udhë e pafund",
+          "source": "https://eurovoix.com/2026/12/19/festivali-i-kenges-65-final-running-order-nostalgia-night-guests-announced/"
+        },
+        {
+          "id": "2027-al-algert-sala",
+          "artist": "Algert Sala",
+          "title": "Ika",
+          "source": "https://eurovoix.com/2026/12/19/festivali-i-kenges-65-final-running-order-nostalgia-night-guests-announced/"
+        },
+        {
+          "id": "2027-al-ana-bushgjokaj",
+          "artist": "Ana Bushgjokaj",
+          "title": "Zani i jetës",
+          "source": "https://eurovoix.com/2026/12/19/festivali-i-kenges-65-final-running-order-nostalgia-night-guests-announced/"
+        },
+        {
+          "id": "2027-al-vanesa-sono",
+          "artist": "Vanesa Sono",
+          "title": "Besa",
+          "source": "https://eurovoix.com/2026/12/19/festivali-i-kenges-65-final-running-order-nostalgia-night-guests-announced/"
+        },
+        {
+          "id": "2027-al-mikela-paluca",
+          "artist": "Mikela Paluca",
+          "title": "Kjo isha unë",
+          "source": "https://eurovoix.com/2026/12/19/festivali-i-kenges-65-final-running-order-nostalgia-night-guests-announced/"
+        },
+        {
+          "id": "2027-al-eldis-arrnjeti",
+          "artist": "Eldis Arrnjeti",
+          "title": "Atje",
+          "source": "https://eurovoix.com/2026/12/19/festivali-i-kenges-65-final-running-order-nostalgia-night-guests-announced/"
+        },
+        {
+          "id": "2027-al-gigliola-haveriku",
+          "artist": "Gigliola Haveriku",
+          "title": "Ne humbëm",
+          "source": "https://eurovoix.com/2026/12/19/festivali-i-kenges-65-final-running-order-nostalgia-night-guests-announced/"
+        },
+        {
+          "id": "2027-al-auron-deva-dj-sardi",
+          "artist": "Auron Deva & DJ Sardi",
+          "title": "Bashkë",
+          "source": "https://eurovoix.com/2026/12/19/festivali-i-kenges-65-final-running-order-nostalgia-night-guests-announced/",
+          "winner": true
+        },
+        {
+          "id": "2027-al-arsi-bako",
+          "artist": "Arsi Bako",
+          "title": "Kurajo",
+          "source": "https://eurovoix.com/2026/12/19/festivali-i-kenges-65-final-running-order-nostalgia-night-guests-announced/"
+        },
+        {
+          "id": "2027-al-kejsi-tola",
+          "artist": "Kejsi Tola",
+          "title": "Ndizen yjet",
+          "source": "https://eurovoix.com/2026/12/19/festivali-i-kenges-65-final-running-order-nostalgia-night-guests-announced/"
+        },
+        {
+          "id": "2027-al-chip-deva",
+          "artist": "Chip Deva",
+          "title": "Merre me mend",
+          "source": "https://eurovoix.com/2026/12/19/festivali-i-kenges-65-final-running-order-nostalgia-night-guests-announced/"
+        },
+        {
+          "id": "2027-al-xhon-jesku",
+          "artist": "Xhon Jesku",
+          "title": "Grua",
+          "source": "https://eurovoix.com/2026/12/19/festivali-i-kenges-65-final-running-order-nostalgia-night-guests-announced/"
+        },
+        {
+          "id": "2027-al-josif-gjipali-ardita-meni",
+          "artist": "Josif Gjipali & Ardita Meni",
+          "title": "Çfarë jemi ne pa dashuri",
+          "source": "https://eurovoix.com/2026/12/19/festivali-i-kenges-65-final-running-order-nostalgia-night-guests-announced/"
+        },
+        {
+          "id": "2027-al-ardit-cuni",
+          "artist": "Ardit Çuni",
+          "title": "Çike",
+          "source": "https://eurovoix.com/2026/12/19/festivali-i-kenges-65-final-running-order-nostalgia-night-guests-announced/"
+        },
+        {
+          "id": "2027-al-orgesa-zaimi",
+          "artist": "Orgesa Zaimi",
+          "title": "Hile",
+          "source": "https://eurovoix.com/2026/12/19/festivali-i-kenges-65-final-running-order-nostalgia-night-guests-announced/"
+        },
+        {
+          "id": "2027-al-herva-novaku",
+          "artist": "Herva Novaku",
+          "title": "Ktheje dhomën përmbys",
+          "source": "https://eurovoix.com/2026/12/19/festivali-i-kenges-65-final-running-order-nostalgia-night-guests-announced/"
+        }
+      ]
+    },
+    {
       "id": "2027-mt-semi",
       "name": "Malta Eurovision Song Contest",
       "country": "Malta",
