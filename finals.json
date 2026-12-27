@@ -1,7 +1,7 @@
 {
   "version": 1,
   "season": 2027,
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "finals": [
     {
       "id": "2027-al-final",
@@ -580,6 +580,12 @@
           "artist": "Iza Płóciennik",
           "title": "Blame It on Me",
           "source": "https://www.eurovision.com/stories/10-acts-compete-to-represent-poland-2027/"
+        },
+        {
+          "id": "2027-pl-karolina-leszko",
+          "artist": "Karolina Leszko",
+          "title": "Do I Ever Cross Your Mind",
+          "source": "https://eurovoix.com/2026/12/26/karolina-leszko-awarded-final-wildcard-for-krajowe-preselekcje-do-eurowizji-2027/"
         },
         {
           "id": "2027-pl-kuba-szmajkowsky",
