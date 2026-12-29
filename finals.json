@@ -1,7 +1,7 @@
 {
   "version": 1,
   "season": 2027,
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "finals": [
     {
       "id": "2027-al-semi-1",
@@ -298,6 +298,91 @@
           "source": "https://eurovoix.com/2026/12/19/festivali-i-kenges-65-final-running-order-nostalgia-night-guests-announced/"
         }
       ]
+    },
+    {
+      "id": "2027-lv-quarter",
+      "name": "Supernova",
+      "country": "Latvia",
+      "date": "2027-01-05",
+      "stage": "Wildcard quarter-finals",
+      "source": "https://www.lsm.lv/raksts/kultura/izklaide/07.12.2026-dziesmu-duelos-klausitaji-noteiks-vel-vienu-konkursa-supernova-finalistu.a675101/",
+      "songs": [
+        {
+          "id": "2027-lv-annija-putnina",
+          "artist": "Annija Putniņa",
+          "title": "Higher",
+          "source": "https://www.lsm.lv/raksts/kultura/izklaide/07.12.2026-dziesmu-duelos-klausitaji-noteiks-vel-vienu-konkursa-supernova-finalistu.a675101/"
+        },
+        {
+          "id": "2027-lv-cherry-makes-waves-madara",
+          "artist": "Cherry Makes Waves & Madara",
+          "title": "Roots",
+          "source": "https://www.lsm.lv/raksts/kultura/izklaide/07.12.2026-dziesmu-duelos-klausitaji-noteiks-vel-vienu-konkursa-supernova-finalistu.a675101/"
+        },
+        {
+          "id": "2027-lv-danny-silver",
+          "artist": "Danny Silver",
+          "title": "Freak Show",
+          "source": "https://www.lsm.lv/raksts/kultura/izklaide/07.12.2026-dziesmu-duelos-klausitaji-noteiks-vel-vienu-konkursa-supernova-finalistu.a675101/"
+        },
+        {
+          "id": "2027-lv-medus",
+          "artist": "Medus",
+          "title": "Acīm tavējām",
+          "source": "https://www.lsm.lv/raksts/kultura/izklaide/07.12.2026-dziesmu-duelos-klausitaji-noteiks-vel-vienu-konkursa-supernova-finalistu.a675101/"
+        },
+        {
+          "id": "2027-lv-perle",
+          "artist": "Pėrle",
+          "title": "Diva",
+          "source": "https://www.lsm.lv/raksts/kultura/izklaide/07.12.2026-dziesmu-duelos-klausitaji-noteiks-vel-vienu-konkursa-supernova-finalistu.a675101/"
+        },
+        {
+          "id": "2027-lv-rick-feds-anodyne",
+          "artist": "Rick Feds & Anodyne",
+          "title": "Lose It All",
+          "source": "https://www.lsm.lv/raksts/kultura/izklaide/07.12.2026-dziesmu-duelos-klausitaji-noteiks-vel-vienu-konkursa-supernova-finalistu.a675101/"
+        },
+        {
+          "id": "2027-lv-signia",
+          "artist": "Signia",
+          "title": "Overgrown",
+          "source": "https://www.lsm.lv/raksts/kultura/izklaide/07.12.2026-dziesmu-duelos-klausitaji-noteiks-vel-vienu-konkursa-supernova-finalistu.a675101/"
+        },
+        {
+          "id": "2027-lv-whack",
+          "artist": "Whack!",
+          "title": "Night Ride",
+          "source": "https://www.lsm.lv/raksts/kultura/izklaide/07.12.2026-dziesmu-duelos-klausitaji-noteiks-vel-vienu-konkursa-supernova-finalistu.a675101/"
+        }
+      ]
+    },
+    {
+      "id": "2027-lv-semi-1",
+      "name": "Supernova",
+      "country": "Latvia",
+      "date": "2027-01-11",
+      "stage": "Wildcard semi-final 1",
+      "source": "https://www.lsm.lv/raksts/kultura/izklaide/07.12.2026-dziesmu-duelos-klausitaji-noteiks-vel-vienu-konkursa-supernova-finalistu.a675101/",
+      "songs": []
+    },
+    {
+      "id": "2027-lv-semi-2",
+      "name": "Supernova",
+      "country": "Latvia",
+      "date": "2027-01-12",
+      "stage": "Wildcard semi-final 2",
+      "source": "https://www.lsm.lv/raksts/kultura/izklaide/07.12.2026-dziesmu-duelos-klausitaji-noteiks-vel-vienu-konkursa-supernova-finalistu.a675101/",
+      "songs": []
+    },
+    {
+      "id": "2027-lv-wildcard-final",
+      "name": "Supernova",
+      "country": "Latvia",
+      "date": "2027-01-13",
+      "stage": "Wildcard final",
+      "source": "https://www.lsm.lv/raksts/kultura/izklaide/07.12.2026-dziesmu-duelos-klausitaji-noteiks-vel-vienu-konkursa-supernova-finalistu.a675101/",
+      "songs": []
     },
     {
       "id": "2027-mt-semi",
